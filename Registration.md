@@ -14,7 +14,7 @@ LambdaLib2's `registration` package offer three annotations to let you organize 
 
 To dispatch `PreInitialization`, `Initialization` etc. we must execute methods on a per-mod basis. Thus for each method we have to know which mod it belongs to.
 
-We use a package-based approach for determining methods' belongings. Annotate your mod's main class with `@RegistryMod` class will mark everything in the package of the mod, and all its subpackages belong to this mod. (You can specify your own package using `rootPackage` attribute.
+We use a package-based approach for determining methods' belongings. Annotate your mod's main class with `@RegistryMod` class will mark everything in the mod package or all subpackages as belong to this mod. (You can specify your own package using `rootPackage` attribute.
 
 Example:
 
