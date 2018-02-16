@@ -8,7 +8,7 @@ As you know, in forge post MC 1.8 there are two ways to register anything:
 
 There is one thing **inherently wrong** with this approach, because this make your main mod depend on **everything you register**. For 1 it's obvious since the method can only be put inside main mod class; For 2, you have to register your event handler, which you can only be initiated from your mod. (Same argument goes for proxy, which is essentially the same: it depends on EVERYTHING it needs to register).
 
-LambdaLib2's `registration` package offer three annotations to let you organize your registration in a clean, modular way. Basically, you annotate a static method to mark it for registration, and it will automatically be called at later registration stage. No any nasty dependency is needed.
+LambdaLib2's `registration` package offer three annotations to let you organize your registration in a clean, modular way. Basically, you annotate a static method to mark it for registration, and it will automatically be called at later registration stage. No nasty dependency is needed.
 
 ## `@RegistryMod` annotation
 
@@ -24,6 +24,7 @@ package testmod;
 @RegistryMod
 @Mod(...) 
 public class TestMod {
+    ...
 }
 ```
 
@@ -55,6 +56,8 @@ package testmod.init;
 
 public class LoadItemTest {
     @RegistryCallback
-    private static void registerItems(RegistryEvent.Register<Item> ev) { ... }
+    private static void registerItems(RegistryEvent.Register<Item> ev) { 
+        ... 
+    }
 }
 ```
