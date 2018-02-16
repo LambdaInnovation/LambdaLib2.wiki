@@ -1,7 +1,7 @@
 
 LambdaLib2 encourages a new way of registering in-mod stuffs by the idea of **dispatching**.
 
-As you know, in forge post MC 1.8.9 there are two ways to register anything:
+As you know, in forge post MC 1.8 there are two ways to register anything:
 
 1. through `@EventHandler` annotated methods in Main Mod (the old way).
 2. through listening to `RegistryEvent.Register<...>` (which is the only way in new versions to register blocks and items)
