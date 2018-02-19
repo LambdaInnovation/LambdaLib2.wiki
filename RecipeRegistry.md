@@ -61,3 +61,5 @@ For every slot of output or input:
 To change the amount of items in itemstacks, use `name*amount`.
 
 To set the meta of items, use `name#meta`.
+
+To set both amount and meta, use `name#meta*amount`.
